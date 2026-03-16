@@ -1,9 +1,7 @@
+build/
+.vscode/
+.settings/
 *.elf
 *.bin
-*.hex
 *.map
-*.o
-*.d
-*.su
-*.ninja_deps
-*.ninja_log
+*.hex
