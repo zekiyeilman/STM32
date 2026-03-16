@@ -1,0 +1,6 @@
+C:/Users/zekiy/Desktop/BSM313_Odev/Blink/build/Debug/CMakeFiles/Blink.dir
+C:/Users/zekiy/Desktop/BSM313_Odev/Blink/build/Debug/CMakeFiles/edit_cache.dir
+C:/Users/zekiy/Desktop/BSM313_Odev/Blink/build/Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/zekiy/Desktop/BSM313_Odev/Blink/build/Debug/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir
+C:/Users/zekiy/Desktop/BSM313_Odev/Blink/build/Debug/cmake/stm32cubemx/CMakeFiles/edit_cache.dir
+C:/Users/zekiy/Desktop/BSM313_Odev/Blink/build/Debug/cmake/stm32cubemx/CMakeFiles/rebuild_cache.dir
